@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./scripts/project-pull.sh:*)",
+      "Bash(./scripts/project-push.sh)"
+    ]
+  }
+}
